@@ -224,6 +224,7 @@ Example Output:
   }
 ]
 
+Give the output as a copy/paste code block of valid JSON only, without any extra text or formatting.
 Here are today's specials to convert:
 [PASTE YOUR ITEMS HERE]`
 
