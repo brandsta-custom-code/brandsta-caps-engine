@@ -224,7 +224,7 @@ Example Output:
   }
 ]
 
-Give the output as a copy/paste code block of valid JSON only, without any extra text or formatting. Ask for clarification if any of the items or categoriesare ambiguous or missing details that you need to clarify.
+Give the output as a copy/paste code block of valid JSON only, without any extra text or formatting. Ask for clarification if any of the items or categories that are ambiguous or missing details that you need to clarify.
 Here are today's specials to convert:
 [PASTE YOUR ITEMS HERE]`
 
